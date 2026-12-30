@@ -31,7 +31,7 @@ lazy val cedi = (project in file("."))
   .settings(
     moduleName := "cedi",
     libraryDependencies ++= Seq(
-      "org.typelevel" %% "cats-effect"    % "3.7.1",
+      "org.typelevel" %% "cats-effect"    % "3.7.2",
       "org.typelevel" %% "log4cats-slf4j" % "2.8.0",
       "org.scalatest" %% "scalatest"      % "3.2.20" % Test,
     ),
